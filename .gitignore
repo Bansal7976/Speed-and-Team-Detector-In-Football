@@ -1,0 +1,38 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+ENV/
+env/
+.yolovenv/
+yolovenv/
+
+# VS Code settings
+.vscode/
+
+# Output videos and images
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+
+# Temporary / intermediate files
+*.log
+*.tmp
+
+# YOLO and other runs folder
+runs/
+output_videos/
+stubs/
+models/
